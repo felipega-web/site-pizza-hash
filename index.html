@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizzaria Hash</title>
+    <link rel="icon" type="image/x-icon" href="./images/logo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fugaz+One&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <a href="#" class="logo">
+          <img src="./images/logo.jpg" alt="Logo Pizzaria Hash" />
+        </a>
+
+        <nav class="navbar">
+          <a href="#home">home</a>
+          <a href="#about">sobre</a>
+          <a href="#menu">menu</a>
+          <a href="#products">promoções</a>
+          <a href="#review">avaliações</a>
+        </nav>
+
+        <div class="icons">
+          <img src="./images/icons/pessoa.svg" alt="ícone de usuário" />
+          <img src="./images/icons/pesquisar.svg" alt="ícone de pesquisa" />
+          <img src="./images/icons/carrinho.svg" alt="ícone de carrinho" />
+          <img
+            id="menu-btn"
+            src="./images/icons/menu.svg"
+            alt="ícone de menu"
+          />
+        </div>
+      </div>
+    </header>
+
+    <section id="home">
+      <div class="content container">
+        <h1 class="heading">Bem vindos à Pizzaria Hash!</h1>
+        <p>
+          Descubra o sabor autêntico das nossas pizzas artesanais, preparadas
+          com ingredientes frescos e de alta qualidade. Venha experimentar uma
+          experiência gastronômica única!
+        </p>
+        <a href="#" class="btn">Faça seu pedido agora mesmo!</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="heading"><span>Sobre</span> nós</h2>
+
+      <div class="row container">
+        <div class="image">
+          <img src="./images/sobre.jpg" alt="sobre nós" />
+        </div>
+
+        <div class="content">
+          <h3>O que torna a PizzaHash especial?</h3>
+          <p>
+            Na PizzaHash, cada pizza é uma obra-prima, feita com paixão e
+            ingredientes selecionados a dedo. Nossa massa é preparada
+            diariamente, garantindo frescor e sabor inigualáveis. Além disso,
+            oferecemos uma variedade de coberturas exclusivas que agradam a
+            todos os paladares. Venha descobrir o verdadeiro sabor da pizza!
+          </p>
+          <p>
+            Nossa missão é proporcionar uma experiência gastronômica memorável,
+            onde cada fatia conta uma história de dedicação e amor pela
+            culinária. Estamos comprometidos em oferecer não apenas uma
+            refeição, mas um momento especial para você e sua família.
+          </p>
+          <a href="#" class="btn">Saiba mais</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <h2 class="heading"><span>Nosso</span> menu</h2>
+
+      <div class="box-container container">
+        <div class="box">
+          <img
+            src="./images/pizza_item_1.jpg"
+            alt="Pizza Explosão de Pepperoni"
+          />
+          <h3>Explosão de Pepperoni</h3>
+          <div class="price">R$55.99 <span>60.99</span></div>
+          <a href="#" class="btn">Adicionar ao carrinho</a>
+        </div>
+
+        <div class="box">
+          <img src="./images/pizza_item_2.jpg" alt="Pizza Aventuras Vegetais" />
+          <h3>Aventuras Vegetais</h3>
+          <div class="price">R$45.99 <span>60.99</span></div>
+          <a href="#" class="btn">Adicionar ao carrinho</a>
+        </div>
+
+        <div class="box">
+          <img
+            src="./images/pizza_item_3.jpg"
+            alt="Pizza Mediterrânea Delícia"
+          />
+          <h3>Mediterrânea Delícia</h3>
+          <div class="price">R$75.99 <span>80.99</span></div>
+          <a href="#" class="btn">Adicionar ao carrinho</a>
+        </div>
+
+        <div class="box">
+          <img src="./images/pizza_item_4.jpg" alt="Pizza Pomodoro do Campo" />
+          <h3>Pomodoro do Campo</h3>
+          <div class="price">R$45.99 <span>50.99</span></div>
+          <a href="#" class="btn">Adicionar ao carrinho</a>
+        </div>
+
+        <div class="box">
+          <img src="./images/pizza_item_5.jpg" alt="Pizza Lusitana Colorida" />
+          <h3>Lusitana Colorida</h3>
+          <div class="price">R$55.99 <span>60.99</span></div>
+          <a href="#" class="btn">Adicionar ao carrinho</a>
+        </div>
+
+        <div class="box">
+          <img src="./images/pizza_item_6.jpg" alt="Pizza Saborosa Lava" />
+          <h3>Saborosa Lava</h3>
+          <div class="price">R$85.99 <span>100.99</span></div>
+          <a href="#" class="btn">Adicionar ao carrinho</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <h2 class="heading">Combos e<span> promoções</span></h2>
+
+      <div class="box-container container">
+        <div class="box">
+          <div class="icons">
+            <a href="#menu"
+              ><img src="./images/icons/carrinho.svg" alt="ícone de carrinho"
+            /></a>
+            <a href="#"
+              ><img src="./images/icons/coracao.svg" alt="ícone de coração"
+            /></a>
+            <a href="#"
+              ><img src="./images/icons/olho.svg" alt="ícone de olho"
+            /></a>
+          </div>
+
+          <div class="image">
+            <img src="./images/promo_1.jpg" alt="Pizza com coca-cola" />
+          </div>
+
+          <div class="content">
+            <h3>Pizza + Refrigerante 2L</h3>
+            <div class="stars">
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+            </div>
+          </div>
+          <div class="price"><span>a partir de </span>R$65.00</div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#menu"
+              ><img src="./images/icons/carrinho.svg" alt="ícone de carrinho"
+            /></a>
+            <a href="#"
+              ><img src="./images/icons/coracao.svg" alt="ícone de coração"
+            /></a>
+            <a href="#"
+              ><img src="./images/icons/olho.svg" alt="ícone de olho"
+            /></a>
+          </div>
+
+          <div class="image">
+            <img src="./images/promo_2.jpg" alt="Pizza com lata de pepsi" />
+          </div>
+
+          <div class="content">
+            <h3>Pizza + Refrigerante 350ml</h3>
+            <div class="stars">
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-1.svg"
+                  alt="estrela sem preenchimento"
+              /></i>
+            </div>
+          </div>
+          <div class="price"><span>a partir de </span>R$50.00</div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#menu"
+              ><img src="./images/icons/carrinho.svg" alt="ícone de carrinho"
+            /></a>
+            <a href="#"
+              ><img src="./images/icons/coracao.svg" alt="ícone de coração"
+            /></a>
+            <a href="#"
+              ><img src="./images/icons/olho.svg" alt="ícone de olho"
+            /></a>
+          </div>
+
+          <div class="image">
+            <img src="./images/promo_1.jpg" alt="Pizza com coca-cola" />
+          </div>
+
+          <div class="content">
+            <h3>Pizza + Refrigerante 600ml</h3>
+            <div class="stars">
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-3.svg"
+                  alt="estrela preenchida"
+              /></i>
+              <i
+                ><img
+                  src="./images/icons/estrela-2.svg"
+                  alt="estrela meio preenchida"
+              /></i>
+            </div>
+          </div>
+          <div class="price"><span>a partir de </span>R$55.00</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="review">
+      <h2 class="heading">O que nossos <span> clientes dizem</span></h2>
+
+      <div class="box-container container">
+        <div class="box">
+          <p>
+            Foi uma experiencia inesquecivel. Cada pedaço da pizza era mais
+            saboroso que o outro! Tudo muito bom!
+          </p>
+          <img class="user" src="./images/cliente_1.jpg" alt="Foto do cliente 1" />
+          <h3>José Silva</h3>
+          <div class="stars">
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img
+                src="./images/icons/estrela-2.svg"
+                alt="estrela meio preenchida"
+            /></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <p>
+            Excelente atendimento e a pizza estava deliciosa! Recomendo a todos.
+            Vale a pena experimentar!
+          </p>
+          <img class="user" src="./images/cliente_2.jpg" alt="Foto do cliente 2" />
+          <h3>Marcos Oliveira</h3>
+          <div class="stars">
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img
+                src="./images/icons/estrela-1.svg"
+                alt="estrela sem preenchimento"
+            /></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <p>
+            A pizza estava deliciosa e o atendimento foi excepcional! Com
+            certeza voltarei a pedir.
+          </p>
+          <img class="user" src="./images/cliente_3.jpg" alt="Foto do cliente 3" />
+          <h3>Ricardo Lima</h3>
+          <div class="stars">
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+            <i
+              ><img src="./images/icons/estrela-3.svg" alt="estrela preenchida"
+            /></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-col">
+          <h4 class="heading-footer">Pizzaria <span>Hash</span></h4>
+          <ul>
+            <li>
+              <a href="#about">Sobre nós</a>
+            </li>
+            <li>
+              <a href="#menu">Menu</a>
+            </li>
+            <li>
+              <a href="#">Política de Privacidade</a>
+            </li>
+            <li>
+              <a href="#">Termos de Serviço</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="heading-footer">Obtenha <span>Ajuda</span></h4>
+          <ul>
+            <li>
+              <a href="#">FAQ</a>
+            </li>
+            <li>
+              <a href="#">Devoluções</a>
+            </li>
+            <li>
+              <a href="#">Opções de Pagamento</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="heading-footer">Siga<span>-nos</span></h4>
+          <div class="social-links">
+            <a href="#"
+              ><img src="./images/icons/whatsapp.svg" alt="WhatsApp"
+            /></a>
+            <a href="#"
+              ><img src="./images/icons/instagram.svg" alt="Instagram"
+            /></a>
+            <a href="#"
+              ><img src="./images/icons/facebook.svg" alt="Facebook"
+            /></a>
+            <a href="#"
+              ><img src="./images/icons/twitter.svg" alt="Twitter"
+            /></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Pizzaria Hash. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
